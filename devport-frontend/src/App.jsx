@@ -529,30 +529,34 @@ const handleAnalyzeReadme = async (repoName, forceRefresh = false) => {
 
           {activeModule === 'governance' ? (
             <EnterpriseGovernanceStudio username={username} />
-          ) : activeModule === 'portfolio' ? (
+                    ) : activeModule === 'portfolio' ? (
+            <div className="space-y-8">
+              <PortfolioBuilderStudio username={profile.githubUsername} />
+              <PortfolioReposAndSocialsStudio username={profile.githubUsername} />
+              <PortfolioConnectAndSeoStudio username={profile.githubUsername} />
+              <PortfolioPdfAndAnalyticsStudio username={profile.githubUsername} />
+            </div>
+          ) : activeModule === 'recruiter' ? (
+            <>
+              <RecruiterPortal
+                currentAnalyzedUser={profile}
+                onInspectCandidate={(ghUser) => {
+                  setUsername(ghUser);
+                  setActiveModule('intelligence');
+                }}
+              />
 
+              <div className="flex justify-end pt-4">
+                <button
+                  type="button"
+                  onClick={() => { setActiveModule('portfolio'); window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' }); }}
+                  className="bg-gradient-to-r from-cyan-500 to-indigo-500 text-white font-extrabold text-xs px-6 py-3 rounded-xl shadow-lg cursor-pointer"
+                >
+                  Next Step (Step 7): Open Candidate Portfolio & Send Recruiter Inquiry →
+                </button>
+              </div>
+            </>
 
- <>
- 
-
-            <RecruiterPortal
-              currentAnalyzedUser={profile}
-              onInspectCandidate={(ghUser) => {
-                setUsername(ghUser);
-                setActiveModule('intelligence');
-              }}
-            />
-
-    <div className="flex justify-end pt-4">
-  <button
-    type="button"
-    onClick={() => { setActiveModule('portfolio'); window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' }); }}
-    className="bg-gradient-to-r from-cyan-500 to-indigo-500 text-white font-extrabold text-xs px-6 py-3 rounded-xl shadow-lg cursor-pointer"
-  >
-    Next Step (Step 7): Open Candidate Portfolio & Send Recruiter Inquiry →
-  </button>
-</div>
-</>
          
           ) : activeModule === 'career' ? (
 
