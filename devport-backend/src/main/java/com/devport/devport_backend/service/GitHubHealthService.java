@@ -160,12 +160,22 @@ public class GitHubHealthService {
         }
     }
 
-    private HttpHeaders createGitHubHeaders() {
-        HttpHeaders headers = new HttpHeaders();
-        headers.set("User-Agent", "DevPort-AI-Architect");
-        if (githubApiToken != null && !githubApiToken.trim().isEmpty()) {
-            headers.set("Authorization", "Bearer " + githubApiToken.trim());
-        }
-        return headers;
+   private HttpHeaders createGitHubHeaders() {
+    HttpHeaders headers = new HttpHeaders();
+
+    headers.set("User-Agent", "DevPort-AI-Architect");
+    headers.setAccept(List.of(MediaType.APPLICATION_JSON));
+    headers.set("X-GitHub-Api-Version", "2022-11-28");
+
+    boolean tokenConfigured =
+            githubApiToken != null && !githubApiToken.trim().isEmpty();
+
+    logger.info("GitHub token configured: {}", tokenConfigured);
+
+    if (tokenConfigured) {
+        headers.setBearerAuth(githubApiToken.trim());
     }
+
+    return headers;
+}
 }
