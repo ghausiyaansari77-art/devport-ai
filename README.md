@@ -13,9 +13,10 @@
 ---
 
 ## 🌐 Live Production Links
-* **Live Web Application (Frontend):** [https://vercel.app](https://vercel.app)
-* **Interactive REST API & Swagger UI (Backend):** [https://onrender.com](https://onrender.com)
-* **Source Repository & CI/CD:** [https://github.com](https://github.com)
+
+* **Live Web Application (Frontend):** https://devport-gttiagg6o-ai-tech-lead.vercel.app/
+* **Interactive REST API & Swagger UI (Backend):** https://devport-ai.onrender.com
+* **Source Repository & CI/CD:** https://github.com/ghausiyaansari77-art/devport-ai
 
 ---
 
