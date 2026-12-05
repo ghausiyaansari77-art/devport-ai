@@ -20,6 +20,33 @@
 
 ---
 
+---
+
+## 📸 Product Screenshots
+
+### 1. GitHub Intelligence Dashboard
+![GitHub Intelligence](screenshots/dashboard.png)
+
+### 2. AI Skill Radar
+![AI Skill Radar](screenshots/skill-radar.png)
+
+### 3. Repository Analytics
+![Repository Analytics](screenshots/repository-analytics.png)
+
+### 4. AI Career Suite
+![AI Career Suite](screenshots/career-suite.png)
+
+### 5. Recruiter Portal
+![Recruiter Portal](screenshots/recruiter-portal.png)
+
+### 6. Portfolio Builder
+![Portfolio Builder](screenshots/portfolio-builder.png)
+
+### 7. Live Developer Portfolio
+![Developer Portfolio](screenshots/developer-portfolio.png)
+
+### 8. SaaS & Governance
+![SaaS Dashboard](screenshots/saas-dashboard.png)
 ## 🏗️ System Architecture
 
 ```text
