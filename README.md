@@ -25,7 +25,7 @@
 ## 📸 Product Screenshots
 
 ### 1. GitHub Intelligence Dashboard
-<img width="700"  alt="Screenshot 2026-12-05 193514" src="https://github.com/user-attachments/assets/9f1e3bfb-8271-4931-9ae8-b45efb4ce15d" />
+<img width="500"  alt="Screenshot 2026-12-05 193514" src="https://github.com/user-attachments/assets/9f1e3bfb-8271-4931-9ae8-b45efb4ce15d" />
 
 ### 2. AI Skill Radar
 ![AI Skill Radar](<img width="1442" height="930" alt="Screenshot 2026-12-05 193545" src="https://github.com/user-attachments/assets/47e0a84b-519e-4398-a5da-583c1ab6beb8" />)
