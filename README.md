@@ -14,7 +14,7 @@
 
 ## 🌐 Live Production Links
 
-* **Live Web Application (Frontend):** https://devport-gttiagg6o-ai-tech-lead.vercel.app/
+* **Live Web Application (Frontend):** https://devport-jrf71uzg5-ai-tech-lead.vercel.app/
 * **Interactive REST API & Swagger UI (Backend):** https://devport-ai.onrender.com
 * **Source Repository & CI/CD:** https://github.com/ghausiyaansari77-art/devport-ai
 
@@ -25,28 +25,31 @@
 ## 📸 Product Screenshots
 
 ### 1. GitHub Intelligence Dashboard
-![GitHub Intelligence](screenshots/dashboard.png)
+![GitHub Intelligence](<img width="1424" height="950" alt="Screenshot 2026-12-05 193514" src="https://github.com/user-attachments/assets/9f1e3bfb-8271-4931-9ae8-b45efb4ce15d" />)
 
 ### 2. AI Skill Radar
-![AI Skill Radar](screenshots/skill-radar.png)
+![AI Skill Radar](<img width="1442" height="930" alt="Screenshot 2026-12-05 193545" src="https://github.com/user-attachments/assets/47e0a84b-519e-4398-a5da-583c1ab6beb8" />)
 
 ### 3. Repository Analytics
-![Repository Analytics](screenshots/repository-analytics.png)
+![Repository Analytics](<img width="1414" height="960" alt="Screenshot 2026-12-05 193637" src="https://github.com/user-attachments/assets/8609ba5f-b3a9-467a-aef0-4ee1a025cecc" />)
 
 ### 4. AI Career Suite
-![AI Career Suite](screenshots/career-suite.png)
+![AI Career Suite](<img width="1433" height="957" alt="Screenshot 2026-12-05 193653" src="https://github.com/user-attachments/assets/524db679-8f16-4ec2-b1ad-e20dfe11cf77" />)
 
 ### 5. Recruiter Portal
-![Recruiter Portal](screenshots/recruiter-portal.png)
+![Recruiter Portal](<img width="1376" height="909" alt="Screenshot 2026-12-05 194008" src="https://github.com/user-attachments/assets/3124299b-579e-4fc7-8f22-0ae6c4f25ad8" />)
 
 ### 6. Portfolio Builder
-![Portfolio Builder](screenshots/portfolio-builder.png)
+![Portfolio Builder](<img width="1378" height="940" alt="Screenshot 2026-12-05 194026" src="https://github.com/user-attachments/assets/cbeba617-6825-46ff-ac5b-91d942a1b79a" />)
 
-### 7. Live Developer Portfolio
-![Developer Portfolio](screenshots/developer-portfolio.png)
+### 7. Programming Language Distribution 
+![Developer Portfolio](<img width="1357" height="830" alt="Screenshot 2026-12-05 193602" src="https://github.com/user-attachments/assets/d3cc4752-14d5-4906-a787-526bf11e44dd" />)
 
 ### 8. SaaS & Governance
-![SaaS Dashboard](screenshots/saas-dashboard.png)
+![SaaS Dashboard](<img width="1340" height="945" alt="Screenshot 2026-12-05 194058" src="https://github.com/user-attachments/assets/045d1b5f-db71-463f-8511-6d58d3747210" />)
+
+### 9. Coding Activity Analyzer
+![Coding Activity Analyzer](<img width="1447" height="864" alt="Screenshot 2026-12-05 193612" src="https://github.com/user-attachments/assets/2ddd6cf1-91ae-4ae7-abe4-545b8f0c024b" />)
 ## 🏗️ System Architecture
 
 ```text
