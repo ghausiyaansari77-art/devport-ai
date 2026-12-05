@@ -50,6 +50,8 @@
 
 ### 9. Coding Activity Analyzer
 <img width="500"  alt="Screenshot 2026-12-05 193612" src="https://github.com/user-attachments/assets/2ddd6cf1-91ae-4ae7-abe4-545b8f0c024b" />
+
+
 ## 🏗️ System Architecture
 
 ```text
