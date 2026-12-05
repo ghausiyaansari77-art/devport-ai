@@ -529,15 +529,14 @@ const handleAnalyzeReadme = async (repoName, forceRefresh = false) => {
 
           {activeModule === 'governance' ? (
             <EnterpriseGovernanceStudio username={username} />
-                    ) : activeModule === 'portfolio' ? (
-            <div className="space-y-8">
-              <PortfolioBuilderStudio username={profile.githubUsername} />
-              <PortfolioReposAndSocialsStudio username={profile.githubUsername} />
-              <PortfolioConnectAndSeoStudio username={profile.githubUsername} />
-              <PortfolioPdfAndAnalyticsStudio username={profile.githubUsername} />
-            </div>
-          ) : activeModule === 'recruiter' ? (
-            <>
+                  ) : activeModule === 'portfolio' ? (
+         <PortfolioBuilderStudio
+           username={profile.githubUsername}
+           repos={repos}
+           profile={profile}
+         />
+       ) : activeModule === 'recruiter' ? (
+        <>
               <RecruiterPortal
                 currentAnalyzedUser={profile}
                 onInspectCandidate={(ghUser) => {
