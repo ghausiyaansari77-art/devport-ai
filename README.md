@@ -133,6 +133,6 @@ npm run dev
 ---
 
 ## 👩‍💻 Author
-**Ghausiya Ansari**  
+**Ghausiya Ansari.**  
 Full-Stack Software Engineer (Java • Spring Boot • React • AI Systems)  
 GitHub: [@ghausiyaansari77-art](https://github.com)
